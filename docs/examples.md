@@ -1,6 +1,51 @@
-# Lucky Changes · Two readings in English and Chinese
+# Lucky Changes · Three readings in English and Chinese
 
 [English home](../README.md) · [中文首页](../README.zh-CN.md)
+
+<a id="love"></a>
+
+## Love and marriage · 想遇到适合结婚的人
+
+**Paste this into a new chat · 复制到新对话**
+
+```text
+$lucky-changes I’m a single man born on May 15, 1992, at 8:15 p.m. in New York (UTC-04:00).
+I’d like to meet someone and eventually get married.
+What does my birth chart suggest about my love life in 2028?
+Please explain in plain English and suggest one thing I can try.
+```
+
+```text
+$lucky-changes 我是男性，单身，公历 1992 年 5 月 15 日晚 8:15 出生于纽约（UTC-04:00）。
+我想认识一个能走到结婚的人。请结合八字看看我 2028 年的姻缘，
+用大白话讲讲，再给我一个能尝试的做法。
+```
+
+**A sample answer** · Start with a question you can actually ask on a date. “What would a good ordinary weekend together look like?” A person who wants a house full of friends and a person who wants quiet time may both want marriage. The useful part is learning how each of you would make room for the other.
+
+**示范回答**　可以先聊一个很具体的问题，“你觉得两个人一起过一个普通周末，怎么过最舒服？”一个人喜欢约朋友来家里，另一个人想安静休息，两个人也可能都想结婚。值得观察的是，你们愿不愿意为对方留一点空间。
+
+### Where does that reading come from? · 这个建议和八字有什么关系？
+
+This example uses a fictional birthday. BaZi is a traditional way to describe a birth time with four pairs of Chinese characters. This calculator converts local time to Beijing time. Here that changes the date. The year and month of a birth chart follow solar terms, so you don’t need to look up a lunar birthday.
+
+示例生辰为虚构数据。八字用四对干支记录出生时刻。程序按北京时间排盘，这里换算后跨了一天。年柱和月柱依节气划分，输入公历即可。
+
+| What the skill checks · 核对项目 | Result · 结果 |
+|---|---|
+| Local birth time · 出生地钟表时间 | May 15, 1992, 20:15 UTC−04:00 |
+| Beijing time · 北京时间 | May 16, 1992, 08:15 UTC+08:00 |
+| Birth chart · 年、月、日、时四柱 | 壬申 · 乙巳 · 壬辰 · 甲辰 |
+| Ten-year cycle in this example · 顺排大运 | 戊申 · March 2019 to March 2029 |
+| Year at the sample date · 以 2028 年 5 月 18 日为例 | 戊申 |
+
+The same pair, 戊申, occurs twice. One traditional reading associates the first character here with pressure. That suggests a question about timing. Do you feel ready to settle down, or do you feel you should be married by now? The chart cannot tell you when you’ll meet someone. The weekend question is one way to explore compatibility.
+
+运年同为戊申。对壬水日主而言，戊为七杀，可以借作压力的意象。由此可以问自己，“我是真的准备好成家了，还是觉得到了该结婚的年纪？”上面的周末问题是把这个提醒用到约会中的一种办法。无法据此推定哪天遇见谁。
+
+**No birth time?** Try “$lucky-changes I don’t know my birth time. Use the present moment for an I Ching reading. What should I pay attention to as I start dating again?”
+
+**不知道出生时间？** 可以问“$lucky-changes 我不知道出生时辰，请按当下起一卦。我准备重新开始约会，最该留意什么？”
 
 ## Is this a good time for a demo? 这天适合演示吗？
 
@@ -70,9 +115,22 @@ Sources · 查核依据　[Original line · 家人](https://zh.wikisource.org/wi
 
 ## A workspace in four views · 四张照片看实验室座位
 
-> $lucky-changes I write at the yellow chair. The door is in the northwest part of the lab and to my right. Would you keep this desk?
->
-> $lucky-changes 我在图中黄色椅子的位置写论文，门在实验室西北侧，坐下时在我右边。要不要换工位？
+Attach photos in a chat that accepts images, or describe your desk. Left and right are from your seat. If you don’t know the compass directions, leave them out. The door’s location, the direction it faces and the direction you face are three different details.
+
+上传照片前先遮挡人脸和屏幕，也可只用文字描述。左右以你坐好时为准。方位不清楚就省略。门在房间的哪个位置、门朝哪里、你面朝哪里是三件事。
+
+```text
+$lucky-changes I’ve attached photos of my office. From my chair, the door is on the right,
+my monitor is in front, the window is on the left and a coworker sits behind me.
+The door is in the northwest part of the room. I don’t know which way I face.
+How might the feng shui affect my focus and career luck? What can I change for free?
+```
+
+```text
+$lucky-changes 这是我的办公室照片。我坐下时，右手是门，正前方是电脑，左手是窗，身后是同事。
+门在房间西北侧，我不知道自己面朝哪个方向。
+这里风水怎么样？对专注和事业运有什么说法？不花钱的话，最先调整哪里？
+```
 
 ![An original diagram based on the four views. The person at the yellow chair faces the top of the diagram.](workspace.svg)
 

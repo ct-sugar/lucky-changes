@@ -6,7 +6,55 @@
 
 English · [简体中文](README.zh-CN.md) · [Worked examples](docs/examples.md) · [How it works](skills/lucky-changes/references/method.en.md) · [Install](#install)
 
-> **Try it** · $lucky-changes I’ve never used the I Ching. Is May 18, 2028 at 10:30 a.m. Beijing time a good moment to demo our prototype? Explain the changing line in everyday English.
+## Install
+
+Run this in a terminal in your project folder with **Node.js 22.20+** and **Git**. Choose your AI agent when prompted.
+
+```sh
+npx skills add ct-sugar/lucky-changes --skill lucky-changes
+```
+
+For Codex across all your projects, append `-a codex -g` to the command. [Manual installation with Node.js 20+](#manual-installation) · [Skills CLI](https://github.com/vercel-labs/skills)
+
+## Try a question
+
+In Codex, open a new chat in your project. Copy a prompt below and change the details. You can ask in your own language. Other agents may use a different shortcut for skills.
+
+### Love and marriage
+
+```text
+$lucky-changes I’m a single man born on May 15, 1992, at 8:15 p.m. in New York (UTC-04:00).
+I’d like to meet someone and eventually get married.
+What does my birth chart suggest about my love life in 2028?
+Please explain in plain English and suggest one thing I can try.
+```
+
+**Sample reading** · The same pair of symbols appears in both the ten-year cycle and the reading for mid-2028. One way to read it is as pressure to meet a deadline. Ask yourself whose timeline you’re following. If you like someone, try asking “What would a good ordinary weekend together look like?” Listen for the everyday life you both want.
+
+This birthday is fictional. Use your usual calendar and local time. If you don’t know the UTC offset, give your birth city and ask the agent to check it. [See how the date becomes a birth chart](docs/examples.md#love).
+
+### Office Feng Shui
+
+Attach your own photos to a chat that can read images. Crop out people and screens. A description works too.
+
+```text
+$lucky-changes I’ve attached photos of my office. From my chair, the door is on the right,
+my monitor is in front, the window is on the left and a coworker sits behind me.
+The door is in the northwest part of the room. I don’t know which way I face.
+How might the feng shui affect my focus and career luck? What can I change for free?
+```
+
+**Sample reading** · Keep the desk for now. In Feng Shui, a steady space behind you symbolizes support. Here, two chairs roll into the same space. Pull them back together. If they touch, stagger them for a week and count how often you’re interrupted. A photo can’t predict a promotion.
+
+If you don’t know where north is, leave that sentence out. [See the layout](#a-room-in-four-photos).
+
+### Choosing a time without a birthday
+
+```text
+$lucky-changes I’ve never used the I Ching. Is May 18, 2028 at 10:30 a.m.
+Beijing time a good moment to demo our prototype?
+Explain the changing line in everyday English.
+```
 
 **A small team demo looks promising.** The reading opens with *The Family*. The first line points to agreeing on roles early. Pick a presenter and someone to field questions. Show one reliable feature and ask the team for one specific piece of feedback. *Gradual Progress* suggests trying this with a small audience before a wider launch.
 
@@ -50,11 +98,13 @@ The birthday converts to day 5 of lunar month 5. The original reading, **37 → 
 
 The four views were redrawn as one diagram. No source photos or screen contents are distributed. The northwest sector tells us the door’s **location**, leaving its outward facing and the chair’s heading unknown. [Read the four observations](docs/examples.md#workspace) or see [how to describe a room](skills/lucky-changes/references/space.en.md).
 
-## Install
+## Manual installation
 
 Requires **Node.js 20+**. No npm dependencies or calculator API key. For Codex, unzip the standalone skill into your workspace’s `.agents/skills/` directory. From the source package, copy the [lucky-changes folder](skills/lucky-changes/) there. Check for `.agents/skills/lucky-changes/SKILL.md`. Open a new conversation and use `$lucky-changes`. Upgrading from Zhouyi Cast v1? Use the new skill name and folder for v2.
 
-For a quick calculation from the repository root, run
+### Test the calculator
+
+From the repository root, run
 
 ```sh
 node skills/lucky-changes/scripts/cast.js --at "2028-05-18T10:30:00+08:00" --json

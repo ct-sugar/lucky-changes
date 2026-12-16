@@ -13,13 +13,13 @@ body,h1,h2,h3,p,figure{margin:0}a{color:var(--violet);text-decoration-thickness:
 h1,h2,h3{line-height:1.22}h2{font:normal 34px/1.25 var(--serif);letter-spacing:-.02em}h3{font-size:19px}strong,b{font-weight:650}
 button,a{touch-action:manipulation}button{background:none;font:inherit;cursor:pointer;border:none;padding:0;color:inherit}button:hover,a:hover{color:#6a36dc}
 :focus-visible{outline:3px solid #dc8217;outline-offset:3px}button[aria-pressed=true]{font-weight:650}button:disabled{cursor:default}
-main,header,footer{width:min(1120px,91%);margin:auto}header,.links,.brand,.lang,.title,.split,.lead,.pair{display:flex;align-items:center;gap:16px}header{height:80px;justify-content:space-between}
+main,header,footer{width:min(1120px,91%);margin:auto}header,.links,.brand,.lang,.title,.pair{display:flex;align-items:center;gap:16px}header{height:80px;justify-content:space-between}
 .brand{gap:10px;font-size:17px;font-weight:650;white-space:nowrap}.brand img{width:34px;border-radius:8px}.links{gap:30px;color:var(--muted);font-size:15px}.links a{color:inherit;text-decoration:none}.links a:hover{color:var(--violet)}.lang{gap:0;background:#eceef8;padding:3px;border-radius:8px}.lang button{font-size:14px;min-width:51px;padding:3px 8px;border-radius:6px}.lang [aria-pressed=true]{background:white;color:var(--violet);box-shadow:0 1px 3px #1b236829}
 .hero{display:grid;grid-template-columns:minmax(0,1fr) 31%;align-items:center;background:#2d256e;border-radius:18px;color:white;padding:40px 6.5%}
 .yin{justify-self:center;width:min(80%,205px);height:auto}
 .hero h1{font:normal clamp(50px,6vw,82px)/1.15 var(--serif);letter-spacing:-.04em}
 .hero .ch{color:#e4e0ff;letter-spacing:.22em;font-size:18px;margin-bottom:7px}.hero p{font-size:18px;color:#efecff;max-width:490px;line-height:1.55;margin-top:19px}
-.lead{margin:25px 0 33px;justify-content:space-between;gap:30px}.lead p{font-size:17px;max-width:720px}
+
 .primary{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--violet);border-radius:9px;color:white;text-decoration:none;padding:12px 22px;font-weight:600;white-space:nowrap}.primary:hover{background:#362392;color:white}
 .content{border-top:1px solid var(--line);padding-top:30px;display:grid;grid-template-columns:minmax(0,1fr) 295px;gap:58px}
 aside{border-left:1px solid var(--line);padding-left:31px}aside h3{margin:6px 0 16px}aside p,.small,footer,figcaption{font-size:14px;color:var(--muted)}aside p{margin:12px 0 20px}
@@ -33,26 +33,52 @@ aside dl{margin:0 0 22px;font-size:14px}aside dl div{display:flex;justify-conten
 .pair>div+div{border-left:1px solid var(--line)}.pair{gap:0;align-items:flex-start}.pair>div{padding:0 6px}.pair small{margin-bottom:5px}
 .answer{font-size:17px}.answer strong{color:var(--teal)}details{margin:20px 0}summary{cursor:pointer;color:var(--violet);font-weight:600}details p{margin-top:8px}.switch{display:flex;gap:10px;align-items:flex-start;margin-top:18px;font-weight:600;color:#35268e;cursor:pointer}.switch input{margin:5px 0 0;height:19px;width:19px;flex:none;accent-color:var(--violet)}
 #plan{width:100%;display:block;border-radius:11px;margin:16px 0 5px}.places{list-style:none;padding:0;display:grid;gap:9px}.places button{height:30px;width:30px;flex:0 0 30px;background:#f1f0ff;border-radius:50%;color:var(--violet);font-weight:650}.places li{display:flex;align-items:flex-start;gap:12px}.places [aria-pressed=true]{background:var(--violet);color:white}
-#calendar,#install{margin:35px 0 0;padding:27px 0 0;border-top:1px solid var(--line)}section>p{margin:14px 0}ol{padding-left:24px}li+li{margin-top:5px}code{font-size:.92em;overflow-wrap:anywhere;background:#eff1fa;border-radius:4px;padding:2px 5px}#command{display:block;margin:8px 0;white-space:pre-wrap;padding:15px 17px;line-height:1.55;font-size:14px;background:#242044;color:white;border-radius:9px}
+#calendar,#manual{margin:35px 0 0;padding:27px 0 0;border-top:1px solid var(--line)}section>p{margin:14px 0}ol{padding-left:24px}li+li{margin-top:5px}code{font-size:.92em;overflow-wrap:anywhere;background:#eff1fa;border-radius:4px;padding:2px 5px}#command{display:block;margin:8px 0;white-space:pre-wrap;padding:15px 17px;line-height:1.55;font-size:14px;background:#242044;color:white;border-radius:9px}
 footer{margin-top:48px;padding:22px 0 40px;border-top:1px solid var(--line)}[hidden]{display:none!important}
 :lang(zh-CN) h2{font-weight:600;font-size:29px}:lang(zh-CN) #question{font-size:19px}:lang(zh-CN) .hero h1{font-family:Georgia,serif}
 @media(max-width:1000px){.content{grid-template-columns:1fr;gap:24px}aside{border-left:none;border-top:1px solid var(--line);padding:21px 0 0}.hero p{font-size:17px}.hero h1{font-size:clamp(43px,6.1vw,64px)}}
-@media(max-width:820px){.hero{padding:30px 5%}.hero p{font-size:16px;margin-top:10px}.lead{align-items:flex-start;flex-direction:column;gap:16px}.hero .ch{font-size:15px}.links{gap:14px}}
+@media(max-width:820px){.hero{padding:30px 5%}.hero p{font-size:16px;margin-top:10px}.hero .ch{font-size:15px}.links{gap:14px}}
 @media(max-width:640px){.links a{display:none}header{height:65px}.brand{font-size:15px;gap:8px}.brand img{width:30px}.lang button{min-width:41px}
 .hero{display:block;position:relative;padding:25px 6%}.hero h1{font-size:clamp(26px,8vw,45px)}.hero p{font-size:16px;margin-top:20px;text-wrap:balance}.hero .ch{font-size:14px;margin-bottom:4px}.yin{position:absolute;width:19%;max-width:77px;right:6%;top:22px}
-.tabs{gap:18px}.tabs button{font-size:16px}.lead{margin:20px 0 27px}.lead p,.answer{font-size:16px}.primary{width:100%}.pair{gap:0}.pair strong{font-size:17px}.pair small{font-size:12px}.times{gap:6px}.times button{font-size:13px;padding:4px 9px}#question{font-size:19px}h2{font-size:29px}.content{padding-top:22px}.callout{padding:13px}.title{gap:5px}}
+.tabs{gap:18px}.tabs button{font-size:16px}.answer{font-size:16px}.primary{width:100%}.pair{gap:0}.pair strong{font-size:17px}.pair small{font-size:12px}.times{gap:6px}.times button{font-size:13px;padding:4px 9px}#question{font-size:19px}h2{font-size:29px}.content{padding-top:22px}.callout{padding:13px}.title{gap:5px}}
 .places li b{display:grid;place-items:center;background:var(--violet);color:white;border-radius:50%;flex:0 0 26px;font-size:14px;height:26px}#birthHelp{margin:7px 0 12px}#compare{margin:10px 0}
+.setup{margin:26px 0 30px}.setup-head,.setup-foot,.terminal,.scopes{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.setup-head h2,:lang(zh-CN) .setup-head h2{font:600 19px/1.4 "Segoe UI","Microsoft Yahei",sans-serif;letter-spacing:0}
+.scopes{gap:4px;font-size:14px}.scopes button{padding:4px 12px;border-radius:6px;color:var(--muted)}.scopes [aria-pressed=true]{color:var(--violet);background:#eeebff}
+.terminal{background:#242044;border-radius:10px;padding:13px 16px;margin:10px 0;flex-wrap:nowrap}
+.terminal code{background:transparent;padding:0;color:#fff;font:15px/1.5 Consolas,"Courier New",monospace;user-select:all}
+.terminal button{border-radius:6px;font-size:14px;line-height:1.6;color:#fafaff;background:#433c71;padding:6px 14px;white-space:nowrap}
+.terminal button:hover{background:#5e5296}.setup-foot a{white-space:nowrap}
+#pitch,#hint{color:var(--muted);margin:10px 0 14px}
+#hint{margin:10px 0 17px;font-size:14px}
+#question{font-size:19px;line-height:1.55;overflow-wrap:anywhere}
+#installCommand span{white-space:nowrap}#manualCopy{position:fixed;left:5vw;bottom:12px;width:90vw;height:7em;background:white;color:var(--ink);z-index:2;font:16px/1.45 Consolas,monospace}
+#copy{font-weight:600}#copy,#copyCmd{min-height:36px}
+.tabs{margin:9px 0 16px}.tabs button{white-space:nowrap}
+#love .answer{margin:0 0 8px}#chartFacts{margin:12px 0;font-size:15px}
+@media(max-width:640px){.setup{margin:18px 0 22px}.setup-head,.setup-foot{gap:6px}.scopes button{padding:4px 7px;font-size:13px}.terminal{padding:12px;gap:9px;flex-wrap:wrap;align-items:center}.terminal code{font-size:14px}.terminal button{width:100%}.tabs{gap:14px}.tabs button{font-size:14px}#question,:lang(zh-CN) #question{font-size:17px}#pitch{font-size:15px}}
+@media(max-width:360px){.tabs{gap:10px}.tabs button{font-size:13px}}
 </style>
 </head>
 <body>
 <header><div class="brand"><img alt="" src="mark.svg">cyber zhouYI</div><nav class="links"><a id="exlink" href="#examples">Examples</a><a id="calink" href="#calendar">Calendar</a><a id="inlink" href="#install">Install</a><div class="lang" role="group" aria-label="Language"><button id="en" lang="en" aria-pressed="true">EN</button><button id="zh" lang="zh-CN" aria-pressed="false">中文</button></div></nav></header>
 <main>
 <div class="hero"><div><div class="ch" lang="zh-CN">赛博周易</div><h1>cyber zhouYI</h1><p id="mission"></p></div><img class="yin" alt="" src="mark.svg"></div>
-<div class="lead"><p id="pitch"></p><a id="start" class="primary" href="#install"></a></div>
+<section class="setup" id="install" aria-labelledby="setupHeading">
+<div class="setup-head"><h2 id="setupHeading">Install the skill</h2>
+<div class="scopes" role="group" aria-labelledby="setupHeading"><button id="project" aria-pressed="true">This project</button><button id="global" aria-pressed="false">Codex · all projects</button></div></div>
+<div class="terminal"><code id="installCommand">npx skills add ct-sugar/lucky-changes --skill lucky-changes</code><button id="copyInstall" aria-live="polite">Copy command</button></div>
+<div class="setup-foot small"><span id="installHint"></span><a id="start" href="#manual">Manual install</a></div>
+</section>
 <div class="content"><div>
 <section id="examples">
-<h2 id="examplesHeading"></h2><div class="tabs" role="group" aria-label="Examples"><button id="dateTab" aria-controls="date"></button><button id="roomTab" aria-controls="room"></button></div>
-<div class="title"><b id="ask"></b><button id="copy"></button></div><p id="question"></p>
+<h2 id="examplesHeading"></h2><p id="pitch"></p>
+<div class="tabs" role="group" aria-labelledby="examplesHeading"><button id="loveTab" aria-controls="love"></button><button id="roomTab" aria-controls="room"></button><button id="dateTab" aria-controls="date"></button></div>
+<div class="title"><b id="ask"></b><button id="copy" aria-live="polite"></button></div><p id="question"></p><p id="hint" hidden></p>
+<div id="love">
+<div class="callout"><h3 id="loveHeading"></h3><p id="loveAnswer"></p></div>
+<p id="loveTry" class="answer"></p><details><summary id="chartTitle"></summary><p id="chartFacts"></p><p id="chartNote" class="small"></p></details>
+</div>
 <div id="date">
 <div class="times" role="group" aria-label="UTC offset"><button id="west">UTC−04:00</button><button id="utc">UTC</button><button id="east">UTC+08:00</button></div>
 <div id="time"></div><p id="answer" class="answer"></p><div class="pair" id="figs"></div>
@@ -68,12 +94,12 @@ footer{margin-top:48px;padding:22px 0 40px;border-top:1px solid var(--line)}[hid
 </div>
 </section>
 <section id="calendar"><h2 id="calendarHeading"></h2><p id="calOne"></p><p id="calTwo"></p><p id="calThree"></p><div class="small"><a id="calendarRef" href="https://www.hko.gov.hk/en/gts/time/calendarinfo.htm"></a> · <a id="lineRef" href="https://zh.wikisource.org/wiki/周易/家人"></a></div></section>
-<section id="install"><h2 id="installHeading"></h2><ol id="steps"></ol><p id="quick"></p><div class="title"><b id="cli"></b><button id="copyCmd"></button></div><code id="command">node scripts/cast.js --at "2028-05-18T10:30:00+08:00" --json</code><p class="small" id="note"></p><a id="download" class="primary" hidden download="lucky-changes-skill-v2.0.1.zip"></a></section>
+<section id="manual"><h2 id="installHeading"></h2><ol id="steps"></ol><p id="quick"></p><div class="title"><b id="cli"></b><button id="copyCmd" aria-live="polite"></button></div><code id="command">node scripts/cast.js --at "2028-05-18T10:30:00+08:00" --json</code><p class="small" id="note"></p><a id="download" class="primary" hidden download="lucky-changes-skill-v2.0.1.zip"></a></section>
 </div><aside>
 <h3 id="about"></h3><dl id="spec"></dl><p id="name"></p><h3 id="modes"></h3><div id="formats"></div><h3 id="privacy"></h3><p id="data"></p>
 </aside></div></main>
 <footer id="foot"></footer>
-<div id="status" role="status" aria-live="polite"></div>
+<textarea hidden readonly id="manualCopy" aria-label="Copy manually · 手动复制"></textarea>
 <script src="page.js"></script>
 </body>
 </html>
