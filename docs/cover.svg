@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="cyber zhouYI · 赛博周易 · lucky-changes">
+  <rect width="1200" height="320" fill="#2d256e" rx="20"/>
+  <g fill="#fff">
+    <text x="77" y="78" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif" font-size="23" fill="#e4e0ff" letter-spacing="5">赛博周易</text>
+    <text x="72" y="177" font-family="Georgia,Times New Roman,serif" font-size="88" letter-spacing="-3">cyber zhouYI</text>
+    <text x="77" y="247" font-family="Arial,sans-serif" font-size="26" fill="#e4e0ff">lucky-changes  ·  I Ching, BaZi and Feng Shui</text>
+  </g>
+  <g transform="translate(885 50) scale(1.1)">
+    <circle cx="100" cy="100" r="98" fill="#fcfcff"/>
+  <path d="M100 5a95 95 0 0 0 0 190a47.5 47.5 0 0 0 0-95a47.5 47.5 0 0 1 0-95Z" fill="#151631"/>
+  <circle cx="100" cy="52.5" r="12" fill="#151631"/>
+  <circle cx="100" cy="147.5" r="12" fill="#fcfcff"/>
+  <circle cx="100" cy="100" r="95" fill="none" stroke="#151631" stroke-width="2"/>
+  </g>
+</svg>

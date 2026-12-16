@@ -1,0 +1,160 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 960 540" width="960" height="540">
+  <defs>
+    <pattern id="lcwTiles" x="48" y="18" width="96" height="84" patternUnits="userSpaceOnUse">
+      <path d="M0 84V0H96" fill="none" stroke="#d8e4ee" stroke-width="1.5"/>
+    </pattern>
+    <linearGradient id="lcwLight">
+      <stop stop-color="#fff" stop-opacity=".98"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="lcwOak" x2=".28" y2="1">
+      <stop stop-color="#fff5ce"/>
+      <stop offset="1" stop-color="#ffe7a4"/>
+    </linearGradient>
+    <linearGradient id="lcwCloth" x2=".15" y2="1">
+      <stop stop-color="#c3d5e6"/>
+      <stop offset="1" stop-color="#9eb9d2"/>
+    </linearGradient>
+    <g id="lcwLeaf" stroke="#10534e" stroke-width="1.4" stroke-linejoin="round">
+      <path d="M0 0C-15-7-13-23 0-35 13-22 13-9 0 0Z"/>
+      <path d="M0-1V-24" stroke="#dcf8c3" fill="none" stroke-opacity=".7" stroke-width="1.2"/>
+    </g>
+    <g id="lcwPlant">
+      <circle cx="4" cy="5" r="22" fill="#182852" opacity=".1"/>
+      <circle r="20" stroke="#182852" stroke-width="2.2"/>
+      <circle r="15" fill="#70534b" stroke="#523d35" stroke-width="1.5"/>
+      <g fill="#147768">
+        <use xlink:href="#lcwLeaf" transform="rotate(-18)"/>
+        <use xlink:href="#lcwLeaf" transform="rotate(65) scale(.9 1.04)"/>
+        <use xlink:href="#lcwLeaf" transform="rotate(143) scale(.9 1.08)"/>
+        <use xlink:href="#lcwLeaf" transform="rotate(235) scale(.95 .9)"/>
+      </g>
+      <g fill="#51ad82">
+        <use xlink:href="#lcwLeaf" transform="rotate(21) scale(.76 .78)"/>
+        <use xlink:href="#lcwLeaf" transform="rotate(109) scale(.86 .71)"/>
+        <use xlink:href="#lcwLeaf" transform="rotate(180) scale(.76 .83)"/>
+        <use xlink:href="#lcwLeaf" transform="rotate(-81) scale(.9 .8)"/>
+      </g>
+      <use xlink:href="#lcwLeaf" transform="rotate(-42) scale(.62)" fill="#98ce88"/>
+    </g>
+    <g id="lcwMonitor" stroke="#182852" stroke-linejoin="round">
+      <rect x="-28" y="-17" width="56" height="34" rx="6" fill="#b7c8de" stroke-width="2"/>
+      <rect x="-8" y="-7" width="16" height="15" rx="2" fill="#647c9d" stroke-width="2"/>
+      <rect x="-80" y="-2" width="162" height="13" rx="4" fill="#182852" opacity=".13" stroke="none"/>
+      <rect x="-82" y="-6" width="164" height="12" rx="3" fill="#34496e" stroke-width="2.5"/>
+      <path d="M-76 2H76" stroke="#aed7ec" stroke-width="2"/>
+    </g>
+    <g id="lcwKeyboard" stroke-linejoin="round">
+      <rect x="-50" y="-15" width="100" height="30" rx="5" fill="#fcfdff" stroke="#182852" stroke-width="2.3"/>
+      <path d="M-43-8H43M-43-3H43M-43 2H43M-43 7H-24M25 7H43" stroke="#536a8a" stroke-dasharray="5 3" stroke-width="2.6"/>
+      <path d="M-19 7H18" stroke="#536a8a" stroke-width="3"/>
+      <rect x="67" y="-14" width="16" height="27" rx="8" fill="white" stroke="#182852" stroke-width="2.2"/>
+      <path d="M75-9V-4" stroke="#182852" stroke-width="2.5" stroke-linecap="round"/>
+    </g>
+    <g id="lcwChair" stroke="#182852" stroke-linejoin="round">
+      <rect x="-39" y="-39" width="89" height="94" rx="25" transform="translate(1 2)" fill="#182852" opacity=".09" stroke="none"/>
+      <path d="M-32-38 0 0 32-38M-51 14 0 0 51 14M0 0V49" fill="none" stroke-width="6"/>
+      <g stroke-linecap="round" stroke-width="8">
+        <path d="M-35-35-29-41M29-41 35-35M-52 10-50 18M52 10 50 18M-4 49H4"/>
+      </g>
+      <path d="M-37-19Q-37-37-21-37H21Q37-37 37-19V14Q37 35 21 35H-21Q-37 35-37 14Z" stroke-width="2.6"/>
+      <path d="M-29 1V-20Q-29-29-20-29H20Q29-29 29-20V1" fill="none" stroke="#fff" stroke-opacity=".6" stroke-width="2.5"/>
+      <rect x="-47" y="-21" width="11" height="42" rx="5" fill="#edf4fc" stroke-width="2.4"/>
+      <rect x="36" y="-21" width="11" height="42" rx="5" fill="#edf4fc" stroke-width="2.4"/>
+      <path d="M-36 17Q0 34 36 17L36 30Q0 50-36 30Z" fill="#182852" opacity=".12" stroke="none"/>
+      <path d="M-42 27Q-40 21-33 24Q0 36 33 24Q40 21 42 27L43 31Q43 34 39 36Q0 52-39 36Q-43 34-43 31Z" stroke-width="2.7"/>
+      <path d="M-33 32Q0 45 33 32" stroke="#182852" fill="none" stroke-opacity=".35" stroke-width="1.7"/>
+    </g>
+    <g id="lcwPin">
+      <circle cy="3" r="22" fill="#182852" opacity=".15"/>
+      <circle r="21" stroke="white" stroke-width="3.5" fill="#503ada"/>
+    </g>
+  </defs>
+
+  <rect width="960" height="540" fill="#f0f5fa"/>
+  <path d="M64 24H889V515H64Z" fill="#e7f0f7"/>
+  <path d="M64 24H889V515H64Z" fill="url(#lcwTiles)"/>
+  <path d="M64 92 445 174V224L64 161ZM64 169 445 232V308L64 249ZM64 257 445 316V392L64 332Z" fill="url(#lcwLight)"/>
+  <g stroke="#182852" stroke-linejoin="miter" fill="none">
+    <path d="M64 92V24H889V200M889 340V515H64V332" stroke-width="11" stroke-linecap="square"/>
+    <path d="M62 340H890M210 23V515" opacity=".025" stroke-width="1"/>
+  </g>
+
+  <g stroke-linejoin="round" stroke="#182852">
+    <rect x="51" y="90" width="24" height="246" rx="2" fill="#b8e5ef" stroke-width="2"/>
+    <path d="M59 90V336M67 90V336" stroke="#fff" stroke-width="3.2"/>
+    <path d="M51 167H75M51 251H75" stroke-width="5"/>
+    <rect x="76" y="96" width="54" height="242" rx="4" fill="#182852" opacity=".09" stroke="none"/>
+    <rect x="73" y="90" width="50" height="245" rx="4" fill="#fbfdff" stroke-width="2.6"/>
+    <path d="M79 96V328" stroke="#cad6e5" stroke-width="2"/>
+  </g>
+  <use xlink:href="#lcwPlant" transform="translate(99 148) rotate(-12)" fill="#ffd76e"/>
+  <use xlink:href="#lcwPlant" transform="translate(99 278) rotate(23) scale(.9)" fill="#465579"/>
+
+  <g stroke="#182852" stroke-width="2.5" stroke-linejoin="round">
+    <rect x="772" y="49" width="81" height="129" rx="12" fill="#182852" opacity=".08" stroke="none"/>
+    <rect x="768" y="43" width="77" height="128" rx="10" fill="#e6d9b8"/>
+    <rect x="776" y="51" width="61" height="112" rx="6" fill="#7a786b" stroke-width="1.8"/>
+    <path d="M889 340A140 140 0 0 1 749 200" stroke-width="2" stroke-dasharray="6 6" fill="none" opacity=".65"/>
+    <rect x="749" y="196" width="140" height="9" rx="1" fill="#c4d4e4"/>
+    <path d="M763 195V188H785M763 206V213H785" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <path d="M881 207V333M896 207V333" stroke="#8fa3bf" stroke-width="1.5"/>
+  </g>
+  <use xlink:href="#lcwPlant" transform="translate(800 77) rotate(32) scale(1.22)" fill="#b8ca86"/>
+  <use xlink:href="#lcwPlant" transform="translate(818 124) rotate(76) scale(1.05)" fill="#d8dfa5"/>
+  <use xlink:href="#lcwPlant" transform="translate(785 148) rotate(-8) scale(.82)" fill="#799368"/>
+
+  <g stroke="#182852" stroke-linejoin="round" stroke-width="2.6">
+    <rect x="176" y="49" width="447" height="119" rx="6" fill="#182852" stroke="none" opacity=".095"/>
+    <rect x="170" y="40" width="76" height="125" rx="4" fill="#d0deea"/>
+    <rect x="177" y="47" width="62" height="111" rx="1" fill="#f0f5fa" stroke-width="1.7"/>
+    <path d="M177 103H239" stroke-width="3"/>
+    <g stroke-width="1.6">
+      <rect x="182" y="55" width="12" height="43" rx="1" fill="#829abc"/>
+      <rect x="194" y="51" width="9" height="47" rx="1" fill="#f7f9ff"/>
+      <rect x="203" y="53" width="10" height="45" rx="1" fill="#ffd76e"/>
+      <rect x="224" y="57" width="10" height="42" rx="1" transform="rotate(-15 234 99)" fill="#8ad3c2"/>
+      <rect x="184" y="114" width="48" height="38" rx="3" fill="#c1cfdf"/>
+      <path d="M199 142H217" stroke-width="3" stroke-linecap="round"/>
+    </g>
+    <rect x="247" y="40" width="370" height="120" rx="5" fill="url(#lcwOak)"/>
+    <path d="M254 153H610" stroke="#d9ac4c" stroke-width="1.6"/>
+    <path d="M290 77C323 76 300 47 351 53S415 43 438 75M437 76C484 74 585 38 590 63 598 96 541 89 550 65S598 50 593 100Q588 139 516 117" fill="none" stroke-width="2" stroke-linecap="round"/>
+    <rect x="262" y="50" width="34" height="65" rx="3" fill="#41577d"/>
+    <path d="M272 59V92M278 59V92M284 59V92" fill="none" stroke="#bcd0e5" stroke-width="1.6"/>
+    <circle cx="279" cy="104" r="2.5" fill="#8ad3c2" stroke="none"/>
+    <g stroke-width="1.7">
+      <rect x="311" y="86" width="45" height="56" transform="rotate(-9 334 114)" fill="#dbe4ed"/>
+      <rect x="316" y="85" width="45" height="56" transform="rotate(9 338 113)" fill="#fff"/>
+      <path d="M318 138 335 102 338 101 338 104 321 140 317 143Z" fill="#503ada"/>
+    </g>
+    <rect x="547" y="108" width="50" height="34" rx="3" transform="rotate(5 572 125)" fill="#90c9bd" stroke-width="2"/>
+    <path d="M558 107 555 140" stroke-width="1.5"/>
+  </g>
+  <use xlink:href="#lcwMonitor" transform="translate(432 86)"/>
+  <use xlink:href="#lcwKeyboard" transform="translate(432 125)"/>
+  <use xlink:href="#lcwChair" transform="translate(432 205)" fill="#ffd76e"/>
+
+  <g transform="translate(432 450) rotate(180)">
+    <rect x="-190" y="-63" width="370" height="111" rx="6" fill="#182852" opacity=".09"/>
+    <rect x="-185" y="-56" width="370" height="112" rx="5" fill="#fafcff" stroke-width="2.6" stroke="#182852"/>
+    <path d="M-178 49H178" stroke="#c1d2e3" stroke-width="2"/>
+    <use xlink:href="#lcwMonitor" transform="translate(-68 -17) scale(.83)"/>
+    <use xlink:href="#lcwMonitor" transform="translate(69 -15) rotate(7) scale(.81)"/>
+    <use xlink:href="#lcwKeyboard" transform="translate(0 21)"/>
+    <g stroke="#182852" stroke-width="1.8">
+      <rect x="-160" y="0" width="62" height="40" rx="3" fill="#c0d3e6" transform="rotate(-6 -129 20)"/>
+      <rect x="-151" y="-2" width="58" height="38" rx="2" fill="#fff" transform="rotate(5 -122 17)"/>
+      <rect x="118" y="16" width="50" height="21" rx="5" fill="#c3d5e6"/>
+      <path d="M125 22H159M124 28H154" stroke-linecap="round" stroke-width="2"/>
+    </g>
+  </g>
+  <use xlink:href="#lcwChair" transform="translate(432 350) rotate(180)" fill="url(#lcwCloth)"/>
+
+  <g fill="white" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="24" text-anchor="middle">
+    <g transform="translate(886 269)"><use xlink:href="#lcwPin"/><text y="8">1</text></g>
+    <g transform="translate(432 46)"><use xlink:href="#lcwPin"/><text y="8">2</text></g>
+    <g transform="translate(99 213)"><use xlink:href="#lcwPin"/><text y="8">3</text></g>
+    <g transform="translate(518 341)"><use xlink:href="#lcwPin"/><text y="8">4</text></g>
+  </g>
+</svg>

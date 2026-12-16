@@ -1,0 +1,16 @@
+{
+  "name": "lucky-changes",
+  "version": "2.0.1",
+  "private": true,
+  "description": "Lucky Changes · 赛博周易 — I Ching time readings, optional BaZi and photo-based Feng Shui for AI agents.",
+  "license": "MIT",
+  "type": "commonjs",
+  "main": "skills/lucky-changes/scripts/engine.js",
+  "bin": {"zhouyi-cast": "skills/lucky-changes/scripts/cast.js", "lucky-changes": "skills/lucky-changes/scripts/cast.js"},
+  "scripts": {
+    "start": "node skills/lucky-changes/scripts/cast.js",
+    "test": "node --test",
+    "build": "node tools/build.js"
+  },
+  "engines": {"node": ">=20"}
+}

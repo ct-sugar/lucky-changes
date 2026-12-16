@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; connect-src 'none'; img-src 'self' data: blob:; base-uri 'none'; form-action 'none'">
+<title>cyber zhouYI</title>
+<link rel="icon" href="docs/mark.svg">
+<link rel="stylesheet" href="web/style.css">
+</head>
+<body>
+<header><div class="top"><h1><img class="seal" src="docs/mark.svg" alt="">cyber zhouYI</h1><span class="by">lucky-changes</span><div class="spacer"></div><button type="button" id="how">算法与出处</button><button id="save" type="button">保存解读 ↓</button></div></header>
+<main>
+<aside>
+<form id="form" autocomplete="off" novalidate>
+<h2>起卦资料</h2>
+<div class="timebar"><label for="at">问事时间 · 北京时间</label><button type="button" id="refresh">取当前时间</button></div>
+<input id="at" type="datetime-local" step="1" min="1901-01-01T00:00:00" max="2100-12-31T23:59:59" required>
+<label for="question">所问事项 <small>选填，仅作记录</small></label>
+<input id="question" type="text" placeholder="比如，怎样推进这次合作？" maxlength="500">
+<fieldset>
+<legend>出生资料</legend>
+<div class="tabs">
+<label><input type="radio" name="mode" value="none" checked><span>不用八字</span></label>
+<label><input type="radio" name="mode" value="birth"><span>出生时间</span></label>
+<label><input type="radio" name="mode" value="pillars"><span>已有四柱</span></label>
+</div></fieldset>
+<div id="birthFields" hidden>
+<label for="kind">出生历法</label>
+<select id="kind"><option value="solar">公历 · 北京时间</option><option value="lunar">农历 · 北京时间</option></select>
+<div id="solarFields"><label for="birth">出生日期与时间</label><input type="datetime-local" id="birth" step="1"></div>
+<div id="lunarFields" hidden><label for="birthLunar">农历出生年月日与时间</label>
+<input type="text" id="birthLunar" placeholder="例如 1990-05-10 14:15">
+<label class="toggle"><input type="checkbox" id="leap">出生在闰月</label></div>
+</div>
+<div id="pillarFields" hidden>
+<label for="pillars">年柱、月柱、日柱、时柱</label><input type="text" id="pillars" maxlength="32" placeholder="如 庚午 甲申 癸丑 己未">
+<label for="startAt">首运交接时刻 <small>选填 · 北京时间</small></label><input type="datetime-local" id="startAt" step="1">
+</div>
+<div id="cycleFields" hidden>
+<label for="direction">大运顺逆 <small>选填</small></label>
+<select id="direction">
+<option value="">未指定 · 分列顺逆两案</option>
+<option value="male">男 · 依出生年干阴阳</option>
+<option value="female">女 · 依出生年干阴阳</option>
+<option value="forward">直接指定顺排</option>
+<option value="backward">直接指定逆排</option>
+</select>
+</div>
+<p class="hint" id="note">按问事时间取卦，不需要生日。之后补充八字可沿用同一时刻。</p>
+<div id="photoMount"></div>
+<details class="setting"><summary>日界与历法设置</summary>
+<label for="boundary">四柱日界</label>
+<select id="boundary"><option value="midnight">00:00 子正换日</option><option value="zi">23:00 子初换日</option></select>
+<p class="hint">公历 1901 至 2100 年，固定 UTC+8。农历日按午夜切换，闰月取同名月数。四柱按立春换年、交节换月，时干随所选日干推算。</p></details>
+<p id="error" role="alert" hidden></p>
+<button class="primary" type="submit">起卦并解读</button>
+<button type="button" id="clear">清除资料</button>
+<p class="privacy">本页离线计算。图片只在本机预览。保存的解读可能含问题、四柱、交运时间和空间描述，不含图片。请妥善保管。</p>
+</form>
+</aside>
+<article>
+<div id="empty" hidden><h2>资料已清除</h2><p>选择问事时间，重新起卦。</p></div>
+<p id="dirty" role="status" hidden>资料已改变。请点击“起卦并解读”更新结果。</p>
+<div id="result" aria-live="polite"></div>
+<noscript>请在浏览器中启用 JavaScript，或使用本包的命令行版本。</noscript>
+</article>
+</main>
+<footer>传统文化研习与自我反思用。卦象不能保证未来结果，也不能替代专业判断。</footer>
+<dialog id="method"><form method="dialog"><button class="x" aria-label="关闭">×</button></form>
+<h2>算法与出处</h2>
+<p>上卦取农历年支序数、月数与日数之和，除以八取余。加上时支序数后，除以八取下卦，除以六取动爻。整除时取八或六。地支从子一到亥十二，卦序为乾、兑、离、震、巽、坎、艮、坤。</p>
+<p>从下往上数动爻，阴阳互换得到之卦。本卦二三四爻为下互，三四五爻为上互。动爻所在的三爻卦为用，另一卦为体。合看互卦的卦名和卦义是延伸读法。</p>
+<p>出生四柱不参与时间卦取数。北京时间不作真太阳时校正。按《三命通会》的传统顺逆取法，阳男阴女顺排，阴男阳女逆排。按前后节的分钟差折算，三日折一年。流年以立春为界。</p>
+<p>喜用神取扶抑候选。其余三干各计 1，月支计 3，其余三支各计 1。按藏干顺序单干全取，两干按 7 比 3，三干按 6 比 3 比 1。印比占比低于 45% 或高于 55% 分作偏弱或偏强。近界、极端、无根或调整月令权重后分组改变时暂缓判断。这些权重是本工具的约定。</p>
+<p>方位由你提供。后天八方以北为 0°，顺时针每 45° 一区。位置从所选空间中心量向物件，朝向从物件正面往外量。依《说卦》等作局部类比，只供文化参读，不能推断实际收入。</p>
+<p>起法见《梅花易数》卷一、二。古文来自公版《易經》第 25501 号电子本，部分用字和断句参照通行本。现代提示为本工具撰写。历法采用 6tail 的 lunar-javascript 1.7.9，采用 MIT 许可。</p>
+</dialog>
+<script src="skills/lucky-changes/scripts/vendor/lunar.js"></script>
+<script src="skills/lucky-changes/scripts/hexagrams.js"></script>
+<script src="skills/lucky-changes/scripts/calendar.js"></script>
+<script src="skills/lucky-changes/scripts/cycles.js"></script>
+<script src="skills/lucky-changes/scripts/natal.js"></script>
+<script src="skills/lucky-changes/scripts/space.js"></script>
+<script src="skills/lucky-changes/scripts/plan.js"></script>
+<script src="skills/lucky-changes/scripts/engine.js"></script>
+<script src="web/photo.js"></script>
+<script src="web/app.js"></script>
+</body></html>

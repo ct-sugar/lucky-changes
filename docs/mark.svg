@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" role="img" aria-label="Yin and yang">
+  <circle cx="100" cy="100" r="98" fill="#fcfcff"/>
+  <path d="M100 5a95 95 0 0 0 0 190a47.5 47.5 0 0 0 0-95a47.5 47.5 0 0 1 0-95Z" fill="#151631"/>
+  <circle cx="100" cy="52.5" r="12" fill="#151631"/>
+  <circle cx="100" cy="147.5" r="12" fill="#fcfcff"/>
+  <circle cx="100" cy="100" r="95" fill="none" stroke="#151631" stroke-width="2"/>
+</svg>

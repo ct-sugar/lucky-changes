@@ -1,0 +1,7 @@
+interface:
+  display_name: "lucky-changes"
+  short_description: "I Ching, BaZi and Feng Shui in your own language"
+  icon_small: "./assets/mark.svg"
+  icon_large: "./assets/mark.svg"
+  brand_color: "#503ADA"
+  default_prompt: "Use $lucky-changes to read this moment for me in plain language and suggest one practical next step."
